@@ -1,0 +1,30 @@
+{
+  "name": "projects",
+  "version": "1.0.0",
+  "description": "",
+  "main": "intro.js",
+  "scripts": {
+    "start": "node week2.js",
+    "dev":"nodemon week2.js",
+    "test": "echo\"Error:no test specified\"&& exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youyadev/my-first-repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/youyadev/my-first-repo/issues"
+  },
+  "homepage": "https://github.com/youyadev/my-first-repo#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
